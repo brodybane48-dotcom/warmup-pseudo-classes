@@ -1,0 +1,30 @@
+body{
+margin: 0;
+}
+
+a:link{
+color: pink;
+text-decoration: none;
+}
+
+a:visited{
+color: red;
+}
+
+a{
+color: pink;
+}
+
+a:focus{
+color: green;
+outline: 4px solid red;
+}
+
+a:hover{
+color: purple;
+text-decoration: underline;
+}
+
+a:active{
+color: blue;
+}
